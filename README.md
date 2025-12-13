@@ -6,16 +6,30 @@ This repository serves as a practical log for my structured learning journey in 
 
 This section will be updated as new code and circuit designs are completed and uploaded.
 
-* **[Date]** **[Project Name]:** [Brief description of what was achieved, e.g., "Mastered basic digital output by controlling an LED with a pushbutton."]
+* **Dec 13, 2025** - **[Arduino Up-Down Counter](./Arduino_Up_Down_Counter):**
+    * Built a digital counter using two push buttons (Input).
+    * Implemented logic control (If/Else) and Pull-down resistor circuit.
+    * Used Serial Monitor to display real-time data.
+
+* **Dec 13, 2025** - **[LED Pattern Control](./LED_Pattern_Control):**
+    * Mastered Digital Output by controlling 5 LEDs.
+    * Created animation algorithms (Scanner Effect, Blinking) using `for` and `while` loops.
+    * Learned timing control with `delay()`.
 
 ---
 
 ## ⚙️ Technologies & Skills Practiced
 
-* **Hardware:** Arduino Uno/Nano, various sensors, LEDs, components.
+* **Hardware:** Arduino Uno, LEDs, Push Buttons, Resistors (Pull-down & Current Limiting).
 * **Programming Language:** C++ (Arduino Sketch).
-* **Targeted Skills:** Embedded C++, Digital/Analog I/O, Timers, Interrupts, Serial Data Handling.
+* **Targeted Skills:**
+    * Digital I/O (Input/Output)
+    * Control Structures (`for`, `while`, `if/else`)
+    * Serial Communication
+    * Variable Management (Global vs Local)
 
 ## 🎯 Next Action
 
-The next step is to begin the first practical exercises and upload the code for **LED Control** and **Button Input**.
+The next projects will focus on direct interaction between inputs and outputs:
+1.  **LED Control with Push Button:** Turning an LED on/off using digital input.
+2.  **LED Control with Potentiometer:** Adjusting LED brightness using analog input.
